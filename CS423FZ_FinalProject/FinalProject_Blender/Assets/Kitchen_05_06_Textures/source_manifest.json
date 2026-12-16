@@ -1,0 +1,29 @@
+{
+  "id": "wood_cabinet_worn_long",
+  "source": "https://polyhaven.com/a/wood_cabinet_worn_long",
+  "authors": "Dimitrios Savva and Rico Cilliers",
+  "license": "CC0",
+  "files": {
+    "wood_cabinet_worn_long_diff_1k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_diff_1k.jpg",
+      "size": 420840,
+      "md5": "687b5de76f1b93b16f1dfae7d78b06e9"
+    },
+    "wood_cabinet_worn_long_nor_gl_1k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_nor_gl_1k.jpg",
+      "size": 443331,
+      "md5": "3c7ee2172d1bc5ffb6fce0396b1b2cef"
+    },
+    "wood_cabinet_worn_long_rough_1k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_rough_1k.jpg",
+      "size": 325276,
+      "md5": "6f0a272565aa4b874cf00fabca87d5a6"
+    },
+    "wood_cabinet_worn_long_disp_1k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_disp_1k.jpg",
+      "size": 112364,
+      "md5": "3c473e0b3743b86dbfda16efb9469c57"
+    }
+  },
+  "complete": true
+}

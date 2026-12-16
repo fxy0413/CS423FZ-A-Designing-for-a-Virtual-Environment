@@ -1,0 +1,75 @@
+[
+  {
+    "id": "2DoorLowerCabinet",
+    "source": "https://www.sweethome3d.com/free-3d-models/",
+    "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorLowerCabinet.zip",
+    "license": "CC BY 3.0 Unported",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "complete": true,
+    "sha256": "f9186749c2b985df060eb850a47c06ed3117162212db917ff8424f84793f185f",
+    "files": [
+      "2DoorLowerCabinet.mtl",
+      "2DoorLowerCabinet.obj",
+      "2DoorLowerCabinet1.jpg",
+      "2DoorLowerCabinet2.jpg",
+      "2DoorLowerCabinet3.jpg"
+    ],
+    "author": "Pencilart",
+    "original_dual_license": "Free Art License or CC BY 3.0, at the recipient choice; as stated in the original MTL files"
+  },
+  {
+    "id": "2DoorUpperCabinet",
+    "source": "https://www.sweethome3d.com/free-3d-models/",
+    "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorUpperCabinet.zip",
+    "license": "CC BY 3.0 Unported",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "complete": true,
+    "sha256": "3aa47f0ed54ce4efb926bd941f79ab7eee24f50a3caee657b06b52df466ce314",
+    "files": [
+      "2DoorUpperCabinet.mtl",
+      "2DoorUpperCabinet.obj",
+      "2DoorUpperCabinet1.jpg",
+      "2DoorUpperCabinet2.jpg",
+      "2DoorUpperCabinet3.jpg"
+    ],
+    "author": "Pencilart",
+    "original_dual_license": "Free Art License or CC BY 3.0, at the recipient choice; as stated in the original MTL files"
+  },
+  {
+    "id": "3DrawerCabinet",
+    "source": "https://www.sweethome3d.com/free-3d-models/",
+    "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/3DrawerCabinet.zip",
+    "license": "CC BY 3.0 Unported",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "complete": true,
+    "sha256": "25342f7e41f92683a757ba42f4edc50207db09b30941f9615bee104def5440e5",
+    "files": [
+      "3DrawerCabinet.mtl",
+      "3DrawerCabinet.obj",
+      "3DrawerCabinet1.jpg",
+      "3DrawerCabinet2.jpg",
+      "3DrawerCabinet3.jpg"
+    ],
+    "author": "Pencilart",
+    "original_dual_license": "Free Art License or CC BY 3.0, at the recipient choice; as stated in the original MTL files"
+  },
+  {
+    "id": "kitchenSinkWithMarble",
+    "source": "https://www.sweethome3d.com/free-3d-models/",
+    "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/kitchenSinkWithMarble.zip",
+    "license": "CC BY 3.0 Unported",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "complete": true,
+    "sha256": "8bee3876f2588b2cbc8da7c7fdd19b3e1a238736fc8cc32888ae670d6bfc5936",
+    "files": [
+      "kitchenSinkWithMarble.mtl",
+      "kitchenSinkWithMarble.obj",
+      "kitchenSinkWithMarble1.jpg",
+      "kitchenSinkWithMarble2.jpg",
+      "kitchenSinkWithMarble3.jpg",
+      "kitchenSinkWithMarble4.jpg"
+    ],
+    "author": "Pencilart",
+    "original_dual_license": "Free Art License or CC BY 3.0, at the recipient choice; as stated in the original MTL files"
+  }
+]

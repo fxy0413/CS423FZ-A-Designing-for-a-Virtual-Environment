@@ -1,0 +1,5 @@
+Poly Haven downloaded assets
+License: CC0 1.0 Universal
+Source: https://polyhaven.com/
+Resolution: 1K GLTF packages
+Downloaded for the Cold War bunker escape-room Blender scene.
