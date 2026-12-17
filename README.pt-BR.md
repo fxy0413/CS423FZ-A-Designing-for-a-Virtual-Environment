@@ -1,37 +1,41 @@
-<p align="center">
-  <a href="https://www.maynoothuniversity.ie/"><img src="./figures/maynooth-university.png" width="118" alt="Universidade de Maynooth"></a>
-</p>
+<a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="Universidade de Maynooth"></a>
 
-<h1 align="center">The Last Shift</h1>
+# The Last Shift
 
-<p align="center"><sub><a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <strong>Português (Brasil)</strong></sub></p>
+<sub><a href="./README.md">EN</a> &nbsp;/&nbsp; <a href="./README.zh-CN.md">简中</a> &nbsp;/&nbsp; <strong>PT-BR</strong></sub>
 
-<p align="center">
-  <a href="./TheLastShift%20Demo.mp4"><img src="./figures/bunker-hall.png" width="900" alt="Salão principal do bunker de The Last Shift"></a>
-</p>
+## Demonstração
 
-<p align="center">
-  <strong><a href="./TheLastShift%20Demo.mp4">▶ Veja a demonstração</a></strong> <sub>3:40</sub> &nbsp;·&nbsp;
-  <a href="#blender">Blender</a> &nbsp;·&nbsp; <a href="#unreal-engine">Unreal Engine</a>
-</p>
+[MP4 original](./TheLastShift%20Demo.mp4)
 
-## Sobre o jogo
+https://github.com/user-attachments/assets/dda2970c-43cb-4e46-8faa-94ead1f8253f
 
-Um bunker da Guerra Fria está prestes a ser lacrado, e você é a última pessoa de plantão. Siga os avisos do rádio, restabeleça a energia e conclua a inspeção final. Explore os dois andares e junte as pistas para encontrar a saída.
+> Um bunker da Guerra Fria está prestes a ser lacrado, e você é a última pessoa de plantão. Siga os avisos do rádio, restabeleça a energia e junte as pistas para encontrar a saída.
+
+## Arquivos do projeto
+
+<pre>.
+├── <a href="./FinalProject_Blender/">FinalProject_Blender/</a>
+│   ├── <a href="./FinalProject_Blender/Assets/">Assets/</a>
+│   ├── <a href="./FinalProject_Blender/Blender/">Blender/</a>
+│   │   └── <a href="./FinalProject_Blender/Blender/ColdWar_EscapeRoom.blend">ColdWar_EscapeRoom.blend</a>
+│   └── <a href="./FinalProject_Blender/Scene_Renders/">Scene_Renders/</a>
+├── <a href="./FinalProject_UE/">FinalProject_UE/</a>
+│   ├── <a href="./FinalProject_UE/Config/">Config/</a>
+│   ├── <a href="./FinalProject_UE/Content/">Content/</a>
+│   └── <a href="./FinalProject_UE/TheLabMystery.uproject">TheLabMystery.uproject</a>
+├── <a href="./figures/">figures/</a>
+└── <a href="./TheLastShift%20Demo.mp4">TheLastShift Demo.mp4</a></pre>
 
 ## Blender
 
-A cena editável reúne o salão principal, a sala de controle, as escadas, o corredor do andar superior e as salas de plantão. O arquivo preserva os materiais, as luzes, as câmeras e os objetos de cena originais.
-
-**[Arquivo-fonte do Blender](./FinalProject_Blender/Blender/ColdWar_EscapeRoom.blend)** · [Recursos do projeto e galeria de imagens](./FinalProject_Blender/)
+A cena editável no Blender reúne os ambientes, os objetos de cena, os materiais, as luzes e as câmeras do bunker.
 
 ![Montagem de imagens do Blender com ambientes e objetos do bunker](./figures/scene-renders-collage.png)
 
 ## Unreal Engine
 
-A versão jogável inclui uma lanterna, um inventário, enigmas em diferentes salas e interação em realidade virtual com as duas mãos. Abra o projeto no Unreal Engine 5.4 e carregue o mapa `MainMap`.
-
-**[Arquivo do projeto no UE](./FinalProject_UE/TheLabMystery.uproject)** · [Pasta do projeto](./FinalProject_UE/)
+Abra o `.uproject` no Unreal Engine 5.4 e carregue `MainMap`. O jogo oferece controles por teclado e mouse ou interação em VR com as duas mãos.
 
 ### Controles no computador
 
@@ -56,4 +60,4 @@ A versão jogável inclui uma lanterna, um inventário, enigmas em diferentes sa
 
 ---
 
-<p align="center"><strong>Equipe</strong><br>Yichen He · Xingyou Fang · Xuanning Huang</p>
+**Criação** · Yichen He, Xingyou Fang, Xuanning Huang

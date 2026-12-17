@@ -1,37 +1,41 @@
-<p align="center">
-  <a href="https://www.maynoothuniversity.ie/"><img src="./figures/maynooth-university.png" width="118" alt="梅努斯大学"></a>
-</p>
+<a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="梅努斯大学"></a>
 
-<h1 align="center">The Last Shift · 最后一班岗</h1>
+# The Last Shift
 
-<p align="center"><sub><a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="./README.pt-BR.md">Português (Brasil)</a></sub></p>
+<sub><a href="./README.md">EN</a> &nbsp;/&nbsp; <strong>简中</strong> &nbsp;/&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub>
 
-<p align="center">
-  <a href="./TheLastShift%20Demo.mp4"><img src="./figures/bunker-hall.png" width="900" alt="《最后一班岗》的双层地堡大厅"></a>
-</p>
+## Demo 视频
 
-<p align="center">
-  <strong><a href="./TheLastShift%20Demo.mp4">▶ 观看游戏演示</a></strong> <sub>3:40</sub> &nbsp;·&nbsp;
-  <a href="#blender">Blender</a> &nbsp;·&nbsp; <a href="#unreal-engine">Unreal Engine</a>
-</p>
+[原始 MP4](./TheLastShift%20Demo.mp4)
 
-## 项目简介
+https://github.com/user-attachments/assets/dda2970c-43cb-4e46-8faa-94ead1f8253f
 
-一座冷战地堡即将封存，你是最后一名值班人员。跟随广播指引恢复供电，完成最后一次巡检。探索上下两层，串联线索，找到离开地堡的路线。
+> 一座冷战地堡即将封存，你是最后一名值班人员。跟随广播恢复供电，完成巡检，沿着线索找到出口。
+
+## 项目目录
+
+<pre>.
+├── <a href="./FinalProject_Blender/">FinalProject_Blender/</a>
+│   ├── <a href="./FinalProject_Blender/Assets/">Assets/</a>
+│   ├── <a href="./FinalProject_Blender/Blender/">Blender/</a>
+│   │   └── <a href="./FinalProject_Blender/Blender/ColdWar_EscapeRoom.blend">ColdWar_EscapeRoom.blend</a>
+│   └── <a href="./FinalProject_Blender/Scene_Renders/">Scene_Renders/</a>
+├── <a href="./FinalProject_UE/">FinalProject_UE/</a>
+│   ├── <a href="./FinalProject_UE/Config/">Config/</a>
+│   ├── <a href="./FinalProject_UE/Content/">Content/</a>
+│   └── <a href="./FinalProject_UE/TheLabMystery.uproject">TheLabMystery.uproject</a>
+├── <a href="./figures/">figures/</a>
+└── <a href="./TheLastShift%20Demo.mp4">TheLastShift Demo.mp4</a></pre>
 
 ## Blender
 
-可编辑场景包含大厅、控制室、楼梯、二楼走廊和值班室，保留了原始材质、灯光、相机和道具。
-
-**[Blender 源文件](./FinalProject_Blender/Blender/ColdWar_EscapeRoom.blend)** · [项目素材与渲染图](./FinalProject_Blender/)
+可编辑的 Blender 主场景包含地堡布局、道具、材质、灯光和相机。
 
 ![地堡各房间与道具的 Blender 渲染拼图](./figures/scene-renders-collage.png)
 
 ## Unreal Engine
 
-可玩版本加入了手电筒、物品栏、房间谜题和 VR 双手交互。使用 Unreal Engine 5.4 打开工程并加载 `MainMap`。
-
-**[UE 工程文件](./FinalProject_UE/TheLabMystery.uproject)** · [工程目录](./FinalProject_UE/)
+用 Unreal Engine 5.4 打开 `.uproject` 并加载 `MainMap`，支持键鼠和 VR 双手交互。
 
 ### 键鼠操作
 
@@ -56,4 +60,4 @@
 
 ---
 
-<p align="center"><strong>制作团队</strong><br>Yichen He · Xingyou Fang · Xuanning Huang</p>
+**制作团队** · Yichen He, Xingyou Fang, Xuanning Huang
