@@ -3,12 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="./figures/readme-title.svg" width="510" alt="Escape Room: The Last Shift">
-</p>
-
-<div>
+  <img src="./figures/readme-title.svg" width="510" alt="Escape Room: The Last Shift"><br>
   <img src="./figures/header-divider.svg" width="100%" height="16" alt="">
-</div>
+</p>
 
 <p align="center">Yichen He, Xingyou Fang, Xuanning Huang</p>
 
