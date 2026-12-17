@@ -1,10 +1,14 @@
-<a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="Universidade de Maynooth"></a>
+<p align="right">
+  <a href="https://www.maynoothuniversity.ie/"><img src="./figures/maynooth-university.png" width="104" alt="Universidade de Maynooth"></a>
+</p>
 
-<p><sub><a href="./README.md">EN</a> &nbsp;&nbsp; <a href="./README.zh-CN.md">简中</a> &nbsp;&nbsp; <strong>PT-BR</strong></sub></p>
+<h1 align="center">The Last Shift</h1>
 
-# The Last Shift
+<p align="center">Yichen He, Xingyou Fang, Xuanning Huang</p>
 
-<p><sub>Yichen He, Xingyou Fang, Xuanning Huang</sub></p>
+<p align="center">
+  <a href="./README.md"><strong>English</strong></a> &nbsp;·&nbsp; <a href="./README.zh-CN.md"><strong>简体中文</strong></a> &nbsp;·&nbsp; <strong>Português (Brasil)</strong>
+</p>
 
 ## Demonstração
 
