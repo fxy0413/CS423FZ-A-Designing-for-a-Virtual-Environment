@@ -2,7 +2,9 @@
   <a href="https://www.maynoothuniversity.ie/"><img src="./figures/maynooth-university.png" width="104" alt="Maynooth University"></a>
 </p>
 
-<h1 align="center">The Last Shift</h1>
+<h3 align="center">The Last Shift</h3>
+
+---
 
 <p align="center">Yichen He, Xingyou Fang, Xuanning Huang</p>
 
