@@ -1,11 +1,10 @@
 <a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="Universidade de Maynooth"></a>
 
+<p><sub><a href="./README.md">EN</a> &nbsp;&nbsp; <a href="./README.zh-CN.md">简中</a> &nbsp;&nbsp; <strong>PT-BR</strong></sub></p>
+
 # The Last Shift
 
-<p>
-  Yichen He &nbsp;·&nbsp; Xingyou Fang &nbsp;·&nbsp; Xuanning Huang<br>
-  <sub><a href="./README.md">EN</a> &nbsp;/&nbsp; <a href="./README.zh-CN.md">简中</a> &nbsp;/&nbsp; <strong>PT-BR</strong></sub>
-</p>
+<p><sub>Yichen He, Xingyou Fang, Xuanning Huang</sub></p>
 
 ## Demonstração
 
@@ -15,24 +14,28 @@ https://github.com/user-attachments/assets/dda2970c-43cb-4e46-8faa-94ead1f8253f
 
 ## Blender
 
-A cena editável no Blender reúne os ambientes, os objetos de cena, os materiais, as luzes e as câmeras do bunker.
-
 <pre><a href="./FinalProject_Blender/">FinalProject_Blender/</a>
 ├── <a href="./FinalProject_Blender/Blender/">Blender/</a>
 │   └── <a href="./FinalProject_Blender/Blender/ColdWar_EscapeRoom.blend">ColdWar_EscapeRoom.blend</a>
 ├── <a href="./FinalProject_Blender/Assets/">Assets/</a>
 └── <a href="./FinalProject_Blender/Scene_Renders/">Scene_Renders/</a></pre>
 
+- `ColdWar_EscapeRoom.blend` · Cena editável do bunker com ambientes, objetos, materiais, luzes e câmeras.
+- `Assets/` · Modelos, texturas e créditos dos recursos de terceiros.
+- `Scene_Renders/` · 19 imagens renderizadas da cena no Blender.
+
 ![Montagem de imagens do Blender com ambientes e objetos do bunker](./figures/scene-renders-collage.png)
 
 ## Unreal Engine
-
-Abra o `.uproject` no Unreal Engine 5.4 e carregue `MainMap`. O jogo oferece controles por teclado e mouse ou interação em VR com as duas mãos.
 
 <pre><a href="./FinalProject_UE/">FinalProject_UE/</a>
 ├── <a href="./FinalProject_UE/TheLabMystery.uproject">TheLabMystery.uproject</a>
 ├── <a href="./FinalProject_UE/Config/">Config/</a>
 └── <a href="./FinalProject_UE/Content/">Content/</a></pre>
+
+- `TheLabMystery.uproject` · Abra o projeto no Unreal Engine 5.4 e carregue `MainMap`.
+- `Config/` · Configurações do projeto, incluindo renderização e controles.
+- `Content/` · Mapas, recursos do cenário, áudio e Blueprints dos enigmas e das interações no PC e em VR.
 
 ### Controles no computador
 

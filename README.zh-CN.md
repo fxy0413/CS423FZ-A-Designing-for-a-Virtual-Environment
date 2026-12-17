@@ -1,11 +1,10 @@
 <a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="梅努斯大学"></a>
 
+<p><sub><a href="./README.md">EN</a> &nbsp;&nbsp; <strong>简中</strong> &nbsp;&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub></p>
+
 # The Last Shift
 
-<p>
-  Yichen He &nbsp;·&nbsp; Xingyou Fang &nbsp;·&nbsp; Xuanning Huang<br>
-  <sub><a href="./README.md">EN</a> &nbsp;/&nbsp; <strong>简中</strong> &nbsp;/&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub>
-</p>
+<p><sub>Yichen He, Xingyou Fang, Xuanning Huang</sub></p>
 
 ## Demo 视频
 
@@ -15,24 +14,28 @@ https://github.com/user-attachments/assets/dda2970c-43cb-4e46-8faa-94ead1f8253f
 
 ## Blender
 
-可编辑的 Blender 主场景包含地堡布局、道具、材质、灯光和相机。
-
 <pre><a href="./FinalProject_Blender/">FinalProject_Blender/</a>
 ├── <a href="./FinalProject_Blender/Blender/">Blender/</a>
 │   └── <a href="./FinalProject_Blender/Blender/ColdWar_EscapeRoom.blend">ColdWar_EscapeRoom.blend</a>
 ├── <a href="./FinalProject_Blender/Assets/">Assets/</a>
 └── <a href="./FinalProject_Blender/Scene_Renders/">Scene_Renders/</a></pre>
 
+- `ColdWar_EscapeRoom.blend` · 可编辑的地堡主场景，包含空间布局、道具、材质、灯光和相机。
+- `Assets/` · 原始模型、贴图与第三方素材署名。
+- `Scene_Renders/` · 19 张 Blender 场景效果图。
+
 ![地堡各房间与道具的 Blender 渲染拼图](./figures/scene-renders-collage.png)
 
 ## Unreal Engine
-
-用 Unreal Engine 5.4 打开 `.uproject` 并加载 `MainMap`，支持键鼠和 VR 双手交互。
 
 <pre><a href="./FinalProject_UE/">FinalProject_UE/</a>
 ├── <a href="./FinalProject_UE/TheLabMystery.uproject">TheLabMystery.uproject</a>
 ├── <a href="./FinalProject_UE/Config/">Config/</a>
 └── <a href="./FinalProject_UE/Content/">Content/</a></pre>
+
+- `TheLabMystery.uproject` · UE 工程入口，用 Unreal Engine 5.4 打开后加载 `MainMap`。
+- `Config/` · 渲染、输入等工程默认配置。
+- `Content/` · 地图、场景资产、音频，以及谜题和 PC／VR 交互蓝图。
 
 ### 键鼠操作
 
