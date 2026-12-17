@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="44" viewBox="0 0 510 44">
-  <style>
-    text { fill: #1f2328; }
-    @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
-  </style>
-  <text x="255" y="34" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="32" font-weight="600">Escape Room: The Last Shift</text>
-</svg>

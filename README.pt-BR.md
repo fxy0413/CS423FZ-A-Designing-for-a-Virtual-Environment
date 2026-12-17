@@ -2,10 +2,10 @@
   <a href="https://www.maynoothuniversity.ie/"><img src="./figures/maynooth-university.png" width="104" alt="Universidade de Maynooth"></a>
 </p>
 
-<p align="center">
-  <img src="./figures/readme-title.svg" width="510" alt="Escape Room: The Last Shift"><br>
+<h1 align="center">Escape Room: The Last Shift</h1>
+<div>
   <img src="./figures/header-divider.svg" width="100%" height="16" alt="">
-</p>
+</div>
 
 <p align="center">Yichen He, Xingyou Fang, Xuanning Huang</p>
 
