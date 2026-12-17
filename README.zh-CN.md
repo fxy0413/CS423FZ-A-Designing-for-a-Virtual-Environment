@@ -1,15 +1,10 @@
-<p>
-  <a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="梅努斯大学"></a>
-  <sub>Yichen He, Xingyou Fang, Xuanning Huang</sub><br>
-  <sub><a href="./README.md">EN</a> &nbsp;&nbsp; <strong>简中</strong> &nbsp;&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub>
-</p>
+<a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="梅努斯大学"></a>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./figures/wordmark-dark.png">
-    <img src="./figures/wordmark-light.png" alt="The Last Shift · 最后一班岗" width="100%">
-  </picture>
-</p>
+<p><sub><a href="./README.md">EN</a> &nbsp;&nbsp; <strong>简中</strong> &nbsp;&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub></p>
+
+# The Last Shift
+
+<p><sub>Yichen He, Xingyou Fang, Xuanning Huang</sub></p>
 
 ## Demo 视频
 
