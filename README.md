@@ -1,10 +1,15 @@
-<a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="Maynooth University"></a>
+<p>
+  <a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="Maynooth University"></a>
+  <sub>Yichen He, Xingyou Fang, Xuanning Huang</sub><br>
+  <sub><strong>EN</strong> &nbsp;&nbsp; <a href="./README.zh-CN.md">简中</a> &nbsp;&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub>
+</p>
 
-<p><sub><strong>EN</strong> &nbsp;&nbsp; <a href="./README.zh-CN.md">简中</a> &nbsp;&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub></p>
-
-# The Last Shift
-
-<p><sub>Yichen He, Xingyou Fang, Xuanning Huang</sub></p>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./figures/wordmark-dark.png">
+    <img src="./figures/wordmark-light.png" alt="The Last Shift" width="100%">
+  </picture>
+</p>
 
 ## Demo
 
@@ -17,12 +22,10 @@ https://github.com/user-attachments/assets/dda2970c-43cb-4e46-8faa-94ead1f8253f
 <pre><a href="./FinalProject_Blender/">FinalProject_Blender/</a>
 ├── <a href="./FinalProject_Blender/Blender/">Blender/</a>
 │   └── <a href="./FinalProject_Blender/Blender/ColdWar_EscapeRoom.blend">ColdWar_EscapeRoom.blend</a>
-├── <a href="./FinalProject_Blender/Assets/">Assets/</a>
-└── <a href="./FinalProject_Blender/Scene_Renders/">Scene_Renders/</a></pre>
+└── <a href="./FinalProject_Blender/Assets/">Assets/</a></pre>
 
 - `ColdWar_EscapeRoom.blend` · Editable bunker scene with the layout, props, materials, lighting, and cameras.
 - `Assets/` · Source models, textures, and third-party asset credits.
-- `Scene_Renders/` · 19 stills from the Blender scene.
 
 ![Collage of Blender renders showing rooms and props from the bunker](./figures/scene-renders-collage.png)
 

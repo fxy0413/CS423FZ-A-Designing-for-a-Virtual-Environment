@@ -1,10 +1,15 @@
-<a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="梅努斯大学"></a>
+<p>
+  <a href="https://www.maynoothuniversity.ie/"><img align="right" src="./figures/maynooth-university.png" width="104" alt="梅努斯大学"></a>
+  <sub>Yichen He, Xingyou Fang, Xuanning Huang</sub><br>
+  <sub><a href="./README.md">EN</a> &nbsp;&nbsp; <strong>简中</strong> &nbsp;&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub>
+</p>
 
-<p><sub><a href="./README.md">EN</a> &nbsp;&nbsp; <strong>简中</strong> &nbsp;&nbsp; <a href="./README.pt-BR.md">PT-BR</a></sub></p>
-
-# The Last Shift
-
-<p><sub>Yichen He, Xingyou Fang, Xuanning Huang</sub></p>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./figures/wordmark-dark.png">
+    <img src="./figures/wordmark-light.png" alt="The Last Shift · 最后一班岗" width="100%">
+  </picture>
+</p>
 
 ## Demo 视频
 
@@ -17,12 +22,10 @@ https://github.com/user-attachments/assets/dda2970c-43cb-4e46-8faa-94ead1f8253f
 <pre><a href="./FinalProject_Blender/">FinalProject_Blender/</a>
 ├── <a href="./FinalProject_Blender/Blender/">Blender/</a>
 │   └── <a href="./FinalProject_Blender/Blender/ColdWar_EscapeRoom.blend">ColdWar_EscapeRoom.blend</a>
-├── <a href="./FinalProject_Blender/Assets/">Assets/</a>
-└── <a href="./FinalProject_Blender/Scene_Renders/">Scene_Renders/</a></pre>
+└── <a href="./FinalProject_Blender/Assets/">Assets/</a></pre>
 
 - `ColdWar_EscapeRoom.blend` · 可编辑的地堡主场景，包含空间布局、道具、材质、灯光和相机。
 - `Assets/` · 原始模型、贴图与第三方素材署名。
-- `Scene_Renders/` · 19 张 Blender 场景效果图。
 
 ![地堡各房间与道具的 Blender 渲染拼图](./figures/scene-renders-collage.png)
 
